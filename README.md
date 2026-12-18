@@ -1,29 +1,44 @@
-# Goal Investor
+# Goal Investor 💰
 
-A beginner-friendly investing planner for students and first-time investors in India. Built for the Paytm "Investments and Wealth" problem statement.
+### Plan Today. Achieve Tomorrow.
 
-## Features
-- SIP goal calculator with a risk slider (Low 8%, Medium 12%, High 15%)
-- Goal cards (Laptop, Bike, Trip, Emergency Fund)
-- Inflation adjustment for future prices
-- Risk quiz that suggests a risk level
-- Payment simulator with round-up investing
-- Round-up projection for 1, 3 and 5 years
-- Goal progress dashboard and "What if?" slider
-- My Investments tracker (profit/loss, growth rate, risk score, charts)
-- Start Early comparison (age 19 vs 25)
-- Streaks and badges
-- Learn section (SIP, compounding, risk)
-- Dark mode
+Goal Investor is a beginner-friendly financial planning platform designed for college students and working professionals. It helps users plan future goals, understand savings and investments, track financial progress and build better saving habits — all in one place.
 
-## Note
-This app does not invest money. It only calculates and tracks what the user enters. In a real product, investment data would come from Account Aggregator with the user's permission.
+## 🌟 Features
 
-## Built with
-HTML, CSS, JavaScript, Chart.js. Built using Google AI Studio and Antigravity.
+- **Goal Planning:** Choose goals such as a laptop, bike, trip or emergency fund and set your own target amount.
+- **Risk Assessment:** Understand your investment risk level through a simple quiz.
+- **SIP Calculator:** Estimate how regular monthly savings can grow over time.
+- **Goal Progress Tracker:** Monitor savings, remaining amounts and progress towards your goals.
+- **What-If Simulator:** Compare how saving extra or reducing monthly savings can affect your goal timeline.
+- **Saving Streaks:** Build consistent saving habits through monthly targets, contribution tracking and achievement badges.
+- **Small Savings Simulator:** Explore how small amounts, such as payment round-ups, can add up over time.
+- **Start Early Comparison:** Understand the impact of starting to save earlier through compounding.
+- **My Investments:** Manually track investments, current value, profit and loss.
+- **Learn Basics:** Explore simple explanations of important financial concepts.
 
-## Live link
-https://samarth0625.github.io/Goal-Invester/
+## 🎯 Who Is It For?
 
-## Built by
-Samarth
+- College students planning their first big purchases.
+- Working professionals saving towards future goals.
+- Beginners who want to understand investments and financial planning.
+
+## 🛠️ Built With
+
+- HTML
+- CSS
+- JavaScript
+- Chart.js
+- Browser Local Storage
+
+## 🚀 Live Website
+
+[Visit Goal Investor](https://samarth0625.github.io/Goal-Invester/)
+
+## 📌 Important Note
+
+Goal Investor is an educational financial planning prototype. Calculations and projected returns are estimates, not guarantees. The savings simulator does not transfer real money, and investment information is entered manually by users. The website does not connect directly to banks or investment platforms.
+
+## 🌱 Our Vision
+
+To make financial planning easier and more understandable for beginners, helping people start small, stay consistent and work towards the things they want to achieve in life.
